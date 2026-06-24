@@ -1,0 +1,6 @@
+# OS-SVS Build Artifacts
+_out/
+
+# Avoid tracking local configuration if it contains personal paths
+# (Only ignore if users are expected to change this locally)
+# etc/mdldisk
