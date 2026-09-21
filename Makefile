@@ -15,7 +15,7 @@ MODULES_LST = $(OUTDIR)/modules.lst
 COMP =      $(SCRIPTDIR)/basm.sh
 MDLINST =   $(SCRIPTDIR)/mdlinstall.sh
 LKED =      $(SCRIPTDIR)/lked.sh
-LSTSPLIT =  $(SCRIPTDIR)/lstsplit.sh
+LSTSPLIT =  $(SCRIPTDIR)/lstsplit.py
 CP =        cp -f
 TOUCH =     touch
 
